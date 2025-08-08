@@ -1,0 +1,89 @@
+/* Reset básico */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+  background-color: #f5f7fa;
+  color: #333;
+  padding: 20px;
+  line-height: 1.4;
+}
+
+h1 {
+  color: #1e88e5;
+  margin-bottom: 10px;
+}
+
+button {
+  background-color: #1e88e5;
+  color: white;
+  border: none;
+  padding: 8px 14px;
+  cursor: pointer;
+  border-radius: 5px;
+  transition: background 0.2s ease;
+}
+
+button:hover {
+  background-color: #1565c0;
+}
+
+input {
+  padding: 8px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+#form {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+/* Contenedores de APIs */
+div {
+  margin-bottom: 40px;
+}
+
+/* Estilos para la API de anime */
+#response-2 {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 15px;
+}
+
+#response-2 div {
+  background: white;
+  border-radius: 10px;
+  padding: 10px;
+  text-align: center;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+#response-2 h2 {
+  font-size: 1rem;
+  margin-bottom: 8px;
+  color: #444;
+}
+
+#response-2 img {
+  width: 100%;
+  height: auto;
+  border-radius: 8px;
+}
+
+/* Mensajes de carga y error */
+.loading {
+  text-align: center;
+  color: #777;
+}
+
+.error {
+  text-align: center;
+  color: red;
+}
